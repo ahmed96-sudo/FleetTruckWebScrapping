@@ -1,0 +1,9 @@
+BeautifulSoup4
+bs4
+# itertools
+lxml
+flask
+pip
+gunicorn
+waitress
+flask_cors
